@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this simulator, please cite the conference paper below."
+title: "Teleportation Simulator"
+type: software
+authors:
+  - family-names: "Adamuz-Hinojosa"
+    given-names: "Oscar"
+  - family-names: "Prados-Garzon"
+    given-names: "Jonathan"
+  - family-names: "Vaquero-Gil"
+    given-names: "Sara"
+  - family-names: "Lopez-Soler"
+    given-names: "Juan M."
+repository-code: "https://github.com/<your-user>/<your-repo>"
+license: "MIT"
+
+preferred-citation:
+  type: conference-paper
+  title: "How Many Qubits Can Be Teleported? Scalability of Fidelity-Constrained Quantum Applications"
+  authors:
+    - family-names: "Adamuz-Hinojosa"
+      given-names: "Oscar"
+    - family-names: "Prados-Garzon"
+      given-names: "Jonathan"
+    - family-names: "Vaquero-Gil"
+      given-names: "Sara"
+    - family-names: "Lopez-Soler"
+      given-names: "Juan M."
+  conference: "Joint European Conference on Networks and Communications & 6G Summit (EuCNC/6G Summit)"
+  year: 2026
+  month: 6
+  location: "Malaga, Spain"
+  url: "https://arxiv.org/abs/2603.28672"
